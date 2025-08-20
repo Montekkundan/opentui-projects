@@ -1,0 +1,19 @@
+{
+  "name": "opentui-projects",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/three": "^0.179.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.1.6",
+    "@opentui/react": "^0.1.6",
+    "react": "^19.1.1",
+    "three": "^0.179.1"
+  }
+}
